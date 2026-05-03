@@ -1,0 +1,138 @@
+
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section {
+    background-color: #f4f4f4;
+    margin-top: 100px;
+    padding: 0;
+   
+}
+
+.cart-container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cart-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+    position: relative;
+}
+
+.product-image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.product-details {
+    flex: 1;
+}
+
+.product-title {
+    margin: 0 0 10px;
+}
+
+.quantity-price {
+    display: flex;
+    align-items: center;
+}
+
+.quantity-price label {
+    margin-right: 10px;
+}
+
+.quantity-price input {
+    width: 60px;
+    margin-right: 10px;
+}
+
+.price {
+    font-weight: bold;
+}
+
+.remove-button {
+    position: absolute;
+    right: 0;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 20px;
+}
+.update-button {
+    position: absolute;
+    right: 80px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 20px;
+}
+
+.remove-button:hover {
+    background-color: #c0392b;
+}
+.update-button:hover {
+    background-color:#0056b3;
+}
+.subtotal {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.actions {
+    text-align: center;
+}
+
+.continue-shopping,
+.checkout {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+.continue-shopping {
+    background-color:#007bff;
+}
+
+.checkout {
+    background-color:  #28a745;
+}
+
+.continue-shopping:hover {
+    background-color: #0056b3;
+}
+
+.checkout:hover {
+    background-color: #218838;
+}
